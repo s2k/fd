@@ -8,9 +8,8 @@
 
 ### Ruby
 
-* 3.3.11
-* 3.4.9
-* 4.0.9
+* 3.4.13
+* 4.0.10
 * truffleruby
 * truffleruby+graalvm
 
